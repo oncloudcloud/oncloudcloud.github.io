@@ -615,14 +615,17 @@ body::before {
 
 .mini {
   display: grid;
-  gap: 3px;
-  width: 1.65rem;
+  gap: 4px;
+  width: 1.75rem;
 }
 .mini .ml {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 3px;
-  height: 2px;
+  gap: 18%;
+  height: 2.5px;
+}
+.mini .ml.solid {
+  grid-template-columns: minmax(0, 1fr);
 }
 .mini i {
   background: var(--color-muted);

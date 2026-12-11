@@ -57,7 +57,11 @@
   function miniMarkup(bu) {
     const rows = bu
       .split('')
-      .map((c) => `<span class="ml">${c === '1' ? '<i></i><i></i>' : '<i></i><i></i>'}</span>`)
+      .map((c) =>
+        c === '1'
+          ? '<span class="ml solid"><i></i></span>'
+          : '<span class="ml broken"><i></i><i></i></span>'
+      )
       .reverse()
       .join('');
     return `<span class="mini" aria-hidden="true">${rows}</span>`;
